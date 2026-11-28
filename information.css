@@ -5,7 +5,7 @@ body {
   margin: 0; font-family: Arial, Helvetica, sans-serif;
   background: #f1f5f9; color: #1e293b; line-height: 1.6;
 }
-.site-header { background-image: url('spiderman.jpg'); color: white; padding: 0 7%; }
+.site-header { background-image: url('hacking.gif'); background-size: cover; color: white; padding: 0 7%; }
 .navbar {
   max-width: 1100px; margin: auto; min-height: 72px;
   display: flex; justify-content: space-between; align-items: center; gap: 20px;
@@ -30,14 +30,14 @@ body {
 .project-card:hover { transform: translateY(-5px); box-shadow: 0 12px 25px rgba(15, 23, 42, .12); }
 .project-visual { min-height: 145px; display: flex; justify-content: center; align-items: center; }
 .project-visual span { font-size: 55px; }
-.visual-blue { background-image: url('spiderman1.jpg'); }
-.visual-green { background-image: url('spiderman2.jpg');}
-.visual-purple { background: #ede9fe; }
-.visual-orange { background: #ffedd5; }
+.visual-blue { background-image: url('portofolio.jpg')}
+.visual-green { background-image: url('arduino.jpg')}
+.visual-purple { background-image: url('spiderman.gif') }
+.visual-orange { background-image: url('spreadsheet.gif')}
 .visual-pink { background: #fce7f3; }
 .visual-teal { background: #ccfbf1; }
 .visual-yellow { background: #fef9c3; }
-.visual-slate { background: #e2e8f0; }
+.visual-slate { background-image: url(MFRC.jpg)}
 .project-content { padding: 21px; }
 .category { color: #2563eb; font-size: 11px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; }
 .project-content h3 { margin: 7px 0; color: #0f172a; font-size: 20px; }
@@ -65,3 +65,4 @@ body {
   .project-visual { min-height: 125px; }
   .intro { padding-top: 35px; }
 }
+
