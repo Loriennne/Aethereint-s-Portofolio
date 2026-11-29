@@ -10,6 +10,31 @@ body {
   max-width: 1100px; margin: auto; min-height: 72px;
   display: flex; justify-content: space-between; align-items: center; gap: 20px;
 }
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    padding: 15px 0 45px;
+    align-items: start;
+}
+
+/* Tampilan HP */
+@media screen and (max-width: 600px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 15px 0 30px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    .project-card {
+        width: 100%;
+        margin-top: 0;
+    }
+}
 .brand { color: hwb(0 100% 0%); text-decoration: none; font-weight: bold; font-size: 18px; }
 .back-link { color: #f9f9f9; text-decoration: none; font-size: 14px; }
 .back-link:hover, .footer a:hover { text-decoration: underline; }
