@@ -22,8 +22,8 @@ body {
 .intro h2 { margin: 0 0 8px; color: #0f172a; font-size: 27px; }
 .intro p { max-width: 650px; margin: auto; color: #64748b; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; padding: 15px 0 45px; align-items: start; }
-.project-card:first-child { 
-  margin-top: 25px; }
+.project-card { margin-top: 0; }
+.project-card:first-child { margin-top: 0; }
 
 .project-card {
   background-image: url('burung.jpg'); border-radius: 15px; overflow: hidden; margin-top: 20px; 
@@ -41,7 +41,7 @@ body {
 .visual-orange { background: #ffedd5; }
 .visual-pink { background: #fce7f3; }
 .visual-teal { background: #ccfbf1; }
-.visual-yellow { background: #fef9c3; }
+.visual-yellow { background-image: url('senbud12.jpg'); background-size: cover; }
 .visual-slate { background: #e2e8f0; }
 .project-content { padding: 21px; }
 .category { color: #2563eb; font-size: 11px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; }
